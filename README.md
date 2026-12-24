@@ -1,183 +1,59 @@
-<h1 align="center">👋 Hi, I'm Pankaj Jaswani</h1>
-<h3 align="center">Regional Lead - Sales Strategy, Operations & Analytics</h3>
+# Hi, I'm Pankaj Jaswani 👋
 
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=1565C0&center=true&vCenter=true&repeat=true&width=520&height=25&lines=11%2B+Years+in+Sales+Ops+%26+Analytics;%E2%82%B9800+Cr+Revenue+Portfolio;Analytics+Advisor+to+Leadership;RepoX+AI+Automation+Platform" alt="Typing SVG" /></a>
-</p>
+### AI Operations & Analytics Lead | Building 0-to-1 BI Functions & AI-Native Workflows | Commercial & Revenue Analytics
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pankaj-jaswani&label=%F0%9F%91%81%EF%B8%8F%20%20&color=000000&style=flat-square&label_color=000000" alt="Profile Views" />
-</p>
-
-<p align="center"><b>Connect with me:</b></p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/pankaj-jaswani/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" height="32" alt="LinkedIn"/></a>&nbsp;<b>LinkedIn</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:pankaj.vasudha1@gmail.com" target="_blank"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="32" alt="Gmail"/></a>&nbsp;<b>Gmail</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/pankaj-jaswani" target="_blank"><img src="https://cdn.simpleicons.org/github/181717" height="32" alt="GitHub"/></a>&nbsp;<b>GitHub</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="tel:+917976455221" target="_blank"><img src="https://cdn.simpleicons.org/whatsapp/25D366" height="32" alt="WhatsApp"/></a>&nbsp;<b>WhatsApp</b>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pankaj--jaswani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pankaj-jaswani/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pankaj--jaswani.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://pankaj-jaswani.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pankaj.vasudha1@gmail.com)
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Bust%20in%20Silhouette.png" width="30" /> &nbsp;About Me
+### About Me
 
-> **Decision Science & Sales Analytics Leader** with **11+ years** of experience driving revenue growth, operational efficiency, and AI-led transformation across large-scale sales ecosystems. Acted as a trusted analytics advisor to senior leadership, solving complex business problems using structured, hypothesis-driven approaches and scalable data solutions.
+Most companies don't have a data problem. They have a speed, clarity, and trust problem.
 
-- 🏢 &nbsp;Currently working as **Sales Operations & Analytics Lead** at **vivo India, Rajasthan**
-- 📊 &nbsp;Managing **₹800 Cr+ annual revenue portfolio** with **18% forecast accuracy improvement**
-- 👥 &nbsp;Leading a **cross-functional team of 40+ members** across 1,300+ outlets & 10+ distributors
-- 🚀 &nbsp;Created **RepoX** — an AI-powered platform automating **70%+ workflows** and saving **120+ hours/month**
-- 🎯 &nbsp;Eliminated **₹8–12 Cr monthly leakage** in revenue via strategic incentive design
-- 🎓 &nbsp;**M.Com** (2016) & **B.Com** (2014) in Business Administration & Finance from JNVU, Jodhpur
+Over the past **10+ years**, I have worked across high-volume consumer electronics markets (**Vivo India Rajasthan**) and fast-moving product environments (**iCCONX**) to turn messy, fragmented business data into board-ready commercial decisions.
+
+Today, I lead at the intersection of **Commercial Analytics, AI Operations, and Executive Strategy**. Instead of building bloated reporting teams, I build lean, AI-native analytics functions (**4+ members**) that ship KPI dashboards, automated workflows, and internal decision tools at **5x–10x speed** while maintaining strict metric governance, data verification, and security.
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30" /> &nbsp;Skills & Expertise
+### What I Deliver
 
-<div align="center">
-
-### 📈 Sales Operations & Delivery
-![Sales Operations](https://img.shields.io/badge/Sales_Operations-0D47A1?style=for-the-badge)
-![Pipeline Management](https://img.shields.io/badge/Pipeline_Management-1565C0?style=for-the-badge)
-![SLA Governance](https://img.shields.io/badge/SLA_Governance-1976D2?style=for-the-badge)
-![Revenue Assurance](https://img.shields.io/badge/Revenue_Assurance-1E88E5?style=for-the-badge)
-![Sales Funnel Health](https://img.shields.io/badge/Sales_Funnel_Health-2196F3?style=for-the-badge)
-
-### 🧠 Decision Science & Analytics
-![Hypothesis-Driven Solving](https://img.shields.io/badge/Hypothesis--Driven_Solving-00695C?style=for-the-badge)
-![GTM Strategy](https://img.shields.io/badge/GTM_Strategy-00796B?style=for-the-badge)
-![Pipeline Analytics](https://img.shields.io/badge/Pipeline_Analytics-00897B?style=for-the-badge)
-![Forecasting](https://img.shields.io/badge/Forecasting-009688?style=for-the-badge)
-![Revenue Optimization](https://img.shields.io/badge/Revenue_Optimization-26A69A?style=for-the-badge)
-
-### 👔 Leadership & Consulting
-![Stakeholder Management](https://img.shields.io/badge/Stakeholder_Management-6D4C41?style=for-the-badge)
-![Change Management](https://img.shields.io/badge/Change_Management-795548?style=for-the-badge)
-![Team Leadership 40+](https://img.shields.io/badge/Team_Leadership_(40+)-5D4037?style=for-the-badge)
-
-### 🤖 AI Tools & Workflows
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa1c?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-000000?style=for-the-badge)
-
-</div>
+- **0-to-1 Analytics & Lean Team Leadership:** Building end-to-end analytics functions, North Star KPI frameworks, and self-serve BI ecosystems from scratch with lean, high-output teams.
+- **AI-Native Execution:** Embedding Claude, ChatGPT, Gemini, and automated workflows across analytics and operations to compress delivery cycles from weeks to hours.
+- **Commercial & Revenue Growth Analytics:** Driving YoY sales growth through granular analysis across price bands, customer segments, SKU/model tiers, and distributor/retailer networks.
+- **Data Verification & AI Security Governance:** Serving as the quality gatekeeper by auditing AI-generated outputs, dashboard logic, metric definitions, and data privacy controls so Founders and CXOs can trust every number.
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="30" /> &nbsp;Tools & Platforms
+### Career Journey
 
-<div align="center">
-
-<table align="center">
-  <tr>
-    <td align="center" width="90"><img src="assets/excel-icon.png" width="48" height="48" alt="Excel"/></td>
-    <td align="center" width="90"><img src="assets/powerbi-icon.svg" width="48" height="48" alt="Power BI"/></td>
-    <td align="center" width="90"><img src="assets/tableau-icon.svg" width="48" height="48" alt="Tableau"/></td>
-    <td align="center" width="90"><img src="assets/salesforce-icon.svg" width="48" height="48" alt="Salesforce"/></td>
-    <td align="center" width="90"><img src="assets/mysql-icon.svg" width="48" height="48" alt="SQL"/></td>
-    <td align="center" width="90"><img src="assets/python-icon.svg" width="48" height="48" alt="Python"/></td>
-    <td align="center" width="90"><img src="assets/googlesheets-icon.svg" width="48" height="48" alt="Sheets"/></td>
-    <td align="center" width="90"><img src="assets/vba-icon.png" width="48" height="48" alt="VBA"/></td>
-    <td align="center" width="120"><img src="assets/vwork-logo.png" width="110" alt="VWork"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Excel</b></td>
-    <td align="center"><b>Power BI</b></td>
-    <td align="center"><b>Tableau</b></td>
-    <td align="center"><b>Salesforce</b></td>
-    <td align="center"><b>SQL</b></td>
-    <td align="center"><b>Python</b></td>
-    <td align="center"><b>Sheets</b></td>
-    <td align="center"><b>VBA</b></td>
-    <td align="center"><b>VWork</b></td>
-  </tr>
-</table>
-
-</div>
+| Tenure | Organization | Role |
+| :--- | :--- | :--- |
+| **Aug 2026 – Present** | **iCCONX** | AI Operations & Analytics Lead |
+| **Apr 2021 – Mar 2026** | **Vivo India Rajasthan** | Incharge – Commercial & Revenue Analytics (FOM) |
+| **Aug 2019 – Mar 2021** | **Vivo India Rajasthan** | Executive – Reporting & Analytics (Sales Planning & Operations) |
+| **Oct 2016 – Aug 2019** | **Samsung Mobile** | Sales Operations & Analytics |
+| **Nov 2014 – Sep 2016** | **HTC** | Data Operations & Analytics |
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30" /> &nbsp;Career Journey
+### Selected Impact & Systems Built
 
-<div align="center">
-
-| Period | Brand | Entity | Role | Core Focus & Automation | Key Highlight |
-|:---:|:---:|:---|:---|:---|:---|
-| `Aug 19 – Present` | <img src="assets/vivo-logo.png" width="50"/> | **Bubugao Communication Pvt Ltd** <br/> (vivo Rajasthan) | **Sales Operations & Analytics Lead** | **RepoX Developer**, Forecasting Systems, GTM Analytics | ₹800 Cr Portfolio • 18% Forecast Accuracy <br/> 10-15% Revenue Uplift • RepoX Creator |
-| `Nov 16 – Aug 19` | <img src="assets/samsung-logo.png" width="50"/> | **Ganpati Aasha Future** <br/> (Samsung Partner) | **MIS Lead – Sales Analytics** | Target vs Actual Frameworks, Availability Analytics | 20% Stock-out Reduction <br/> 15% Revenue Growth |
-| `Nov 14 – Oct 16` | <img src="assets/htc-logo.png" width="50"/> | **Vardhan** <br/> (HTC Regional Distribution) | **MIS Executive – Sales Operations** | Distribution Tracking & Dashboarding | 100% KPI Tracking <br/> Productivity Analysis |
-
-</div>
+- **0-to-1 AI-Native Analytics Function (iCCONX):** Built the company's analytics and BI stack from scratch with a lean 4+ analyst team, partnering directly with leadership on North Star KPIs and AI-assisted executive tooling.
+- **Data Quality & Governance Framework:** Three-layer verification system (Power Query + SQL exception detection + executive audit layer) delivering 98% accuracy across an INR 800 Cr+ commercial portfolio.
+- **Revenue Leakage Prevention Engine:** SQL-based anomaly detection framework tracking pricing exceptions, policy violations, and incentive payouts across 10 channel partners, preventing INR 8–12 Cr/month in revenue leakage.
+- **RepoX Automation Platform:** End-to-end desktop reporting and data pipeline automation reducing manual processing effort by 70% and saving 1,200+ hours annually across 100+ stakeholders.
 
 ---
 
-## 🏆 &nbsp;Key Achievements
+### Core Stack & Expertise
 
-<div align="center">
+**Leadership & Strategy:** AI Operations · Analytics Leadership · Commercial & Revenue Analytics · KPI Frameworks · Business Operations (BizOps) · Executive Storytelling · Data Governance & Verification
 
-| 🏆 Achievement | 📊 Impact |
-|:---|:---|
-| Revenue Portfolio Management | **₹800 Cr+** annual revenue managed |
-| Revenue Leakage Mitigation | **₹8–12 Cr/month** savings eliminated |
-| Forecasting Accuracy | **18% improvement** via early-warning systems |
-| RepoX Automation Platform | **70%+** MIS automation • **120+ hours/month** saved |
-| Quarterly Revenue Impact | **₹20+ Cr** quarterly revenue influenced |
-| Platform Adoption | **100+ users** across 10+ distributors |
-| SLA Adherence | **100%** in high-pressure environments |
-
-</div>
+**BI, Data & Automation:** Microsoft Power BI · SQL · Power Query · Power Automate · Python · Generative AI Workflows (Claude, ChatGPT, Gemini) · SharePoint
 
 ---
 
-## 🚀 &nbsp;Project Spotlight: RepoX Automation
-
-<div align="center">
-
-> **"70% Efficiency Gain" isn't just a number.** It’s the result of systematically dismantling manual bottlenecks and replacing them with a unified **Rust-based Agentic Ecosystem**.
-
-</div>
-
-<br/>
-
-### 🔻 1. The Problem: "The VBA & Folder Chaos"
-*   **Fragmented Workflows:** Different VBA files for different tasks (Incentives, Stock, Sales).
-*   **Manual Handling:** Manually saving, splitting, and attaching files for 100+ mails daily.
-*   **Dependency Hell:** Relying on multiple 3rd-party tools (Bulk Renamers, UltraSearch) for basic utility.
-*   **Data Blindspots:** Portals provided *current* data, but no historical tracking or custom lifecycle strategies.
-
-### ⚡ 2. The RepoX Solution (Native Rust App)
-I built **RepoX** to consolidate 5 disparate workflows into one high-speed native application, reducing reporting TAT from **3 days to same-day**.
-
-| Feature Module | Manual/VBA Process | RepoX Automation (Rust) | Impact |
-| :---: | :--- | :--- | :---: |
-| `Intelligent Dispatcher` | Manually split Excel rows, save files, attach to email. | **Drag-n-Drop:** Auto-fetches recent files, auto-splits master data, and dispatches. | **90% Time Saved** in Daily Dispatching |
-| `Data Engine` | VLOOKUPs & Macros on heavy VWork/Portal dumps. | **Rust Native Processing:** Handles Activation, Stock, & Prebooking data in seconds. | **Real-time Insights** vs 2-hr delay |
-| `Integrated Utils` | Switching to external "Bulk Renamer" or "Search" tools. | **Built-in Suite:** Native Bulk Rename (Regex/Prefix) & Quick Search Engine. | **Zero Context Switching** |
-| `Price Intelligence` | Portal showed only 'Current Price'. No history. | **Time-Travel:** Tracks Price Drops, generates Backdated Lists & assigns Life Stages. | **Strategic Advantage** unavailable in official tools |
-| `Accuracy` | High risk of wrong attachments or copy-paste errors. | **100% Precision:** Programmatic splitting and mapping eliminates human error. | **Zero Rework Time** |
-
-<br/>
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="30" /> &nbsp;GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pankaj-jaswani&theme=tokyonight&hide_border=true&background=0D1117&stroke=42A5F5&ring=1565C0&fire=42A5F5&currStreakLabel=42A5F5" width="60%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pankaj-jaswani&theme=tokyonight" width="70%" />
-</p>
-
----
-
-
-
-<p align="center">
-  <b>⭐ If you find my work interesting, consider giving a star! ⭐</b>
-</p>
-
-<p align="center">
-  <i>"Data is the new oil, but only if you refine it."</i>
-</p>
+📫 **Open to connecting** with Founders, COOs, CROs, and Data Leaders building high-leverage, AI-first analytics and operations teams globally: [linkedin.com/in/pankaj-jaswani](https://www.linkedin.com/in/pankaj-jaswani/)
