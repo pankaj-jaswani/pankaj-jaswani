@@ -3,7 +3,7 @@
 ### AI Operations & Analytics Lead | Building 0-to-1 BI Functions & AI-Native Workflows | Commercial & Revenue Analytics
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pankaj--jaswani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pankaj-jaswani/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-pankaj--jaswani.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://pankaj-jaswani.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pankaj--jaswani.github.io-0F5C58?style=for-the-badge&logo=githubpages&logoColor=white)](https://pankaj-jaswani.github.io/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pankaj.vasudha1@gmail.com)
 
 ---
