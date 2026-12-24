@@ -12,14 +12,14 @@
 
 Over the past **11+ years** across high-volume consumer electronics and multi-channel retail distribution (**Vivo India Rajasthan**, **icconX**), I have built commercial analytics and AI operations systems that fix metric trust first, then ship executive BI, anomaly audits, and automated workflows in hours instead of weeks.
 
-Today at **icconX**, I lead **Commercial Analytics, AI Operations, and BI Governance** with a lean team of **4+ analysts**, accelerating KPI dashboards, diagnostics, and internal tools by **5x–10x** while maintaining strict metric verification and data security.
+Today at **icconX**, I lead **Commercial Analytics, AI Operations, and BI Governance** with a lean team of **4+ analysts**, accelerating KPI dashboards, diagnostics, and internal tools cutting turnaround by **70%+** while maintaining strict metric verification and data security.
 
 ---
 
 ### What I Deliver
 
 - **0-to-1 Analytics & Lean Team Leadership:** Building end-to-end analytics functions, commercial KPI hierarchies, and self-serve BI ecosystems from scratch with lean, high-output teams.
-- **AI-Native Execution:** Embedding Claude, ChatGPT, Gemini, and automated workflows across analytics and operations to cut recurring reporting and diagnostic cycles by 70–85%.
+- **AI-Native Execution:** Deploying LLM-powered workflows and process automation across analytics and operations to cut recurring reporting and diagnostic cycles by 70–85%.
 - **Commercial Excellence & Revenue Analytics:** Driving YoY sales growth across price bands, customer segments, SKU/model tiers, and distributor/retailer networks across an **INR 800 Cr+** commercial portfolio.
 - **Data Verification & AI Security Governance:** Acting as the quality gatekeeper by auditing AI-generated outputs, dashboard logic, metric definitions, and data privacy controls so Founders and CXOs can act on verified, P&L-ready numbers.
 
@@ -50,7 +50,7 @@ Today at **icconX**, I lead **Commercial Analytics, AI Operations, and BI Govern
 
 **Leadership & Commercial:** AI Operations · Analytics Leadership · Commercial Excellence & Revenue Analytics · Revenue Operations (RevOps) · Decision Intelligence · Sales & Distribution (S&D) Analytics · KPI Frameworks · Business Operations (BizOps) · Data Governance & Verification
 
-**BI, Data & Automation:** Microsoft Power BI · SQL · Power Query · Power Automate · Python · Generative AI Workflows (Claude, ChatGPT, Gemini) · SharePoint
+**BI, Data & Automation:** Microsoft Power BI · SQL · Power Query · Power Automate · Python · LLM-Powered Analytics Workflows & Process Automation · SharePoint
 
 ---
 
