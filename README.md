@@ -10,9 +10,9 @@
 
 ### About
 
-Over the past **11+ years** across high-volume consumer electronics and multi-channel retail distribution (**Vivo India Rajasthan**, **iCCONX**), I have built commercial analytics and AI operations systems that fix metric trust first, then ship executive BI, anomaly audits, and automated workflows in hours instead of weeks.
+Over the past **11+ years** across high-volume consumer electronics and multi-channel retail distribution (**Vivo India Rajasthan**, **icconX**), I have built commercial analytics and AI operations systems that fix metric trust first, then ship executive BI, anomaly audits, and automated workflows in hours instead of weeks.
 
-Today at **iCCONX**, I lead **Commercial Analytics, AI Operations, and BI Governance** with a lean team of **4+ analysts**, accelerating KPI dashboards, diagnostics, and internal tools by **5x–10x** while maintaining strict metric verification and data security.
+Today at **icconX**, I lead **Commercial Analytics, AI Operations, and BI Governance** with a lean team of **4+ analysts**, accelerating KPI dashboards, diagnostics, and internal tools by **5x–10x** while maintaining strict metric verification and data security.
 
 ---
 
@@ -29,7 +29,7 @@ Today at **iCCONX**, I lead **Commercial Analytics, AI Operations, and BI Govern
 
 | Tenure | Organization | Role |
 | :--- | :--- | :--- |
-| **Aug 2026 – Present** | **iCCONX** | AI Operations & Analytics Lead |
+| **Aug 2026 – Present** | **icconX** | AI Operations & Analytics Lead |
 | **Apr 2021 – Mar 2026** | **Vivo India Rajasthan** | Incharge – Commercial & Revenue Analytics (FOM) |
 | **Aug 2019 – Mar 2021** | **Vivo India Rajasthan** | Executive – Reporting & Analytics (Sales Planning & Operations) |
 | **Oct 2016 – Aug 2019** | **Samsung Mobile** | Analyst – Sales Operations & Reporting |
@@ -39,7 +39,7 @@ Today at **iCCONX**, I lead **Commercial Analytics, AI Operations, and BI Govern
 
 ### Selected Impact & Systems Built
 
-- **0-to-1 AI-Native Analytics Function (iCCONX):** Built the analytics and BI stack from scratch with a lean 4+ analyst team, partnering directly with the Founder on P&L and channel scorecards and audited AI tooling.
+- **0-to-1 AI-Native Analytics Function (icconX):** Built the analytics and BI stack from scratch with a lean 4+ analyst team, partnering directly with the Founder on P&L and channel scorecards and audited AI tooling.
 - **Multi-Layer Data Quality & Governance Framework:** Three-layer verification system (Power Query + SQL exception detection + executive BI audit layer) delivering 98% accuracy across an INR 800 Cr+ commercial portfolio.
 - **Revenue Leakage Prevention Engine:** SQL-based anomaly detection tracking pricing exceptions, scheme violations, and incentive payouts across 10 channel partners, preventing INR 8–12 Cr/month in revenue leakage.
 - **RepoX Automated Data Pipeline:** Desktop pipeline automation reducing daily manual reporting from 3–4 hours to 20 minutes (70% reduction) and saving 1,200+ hours annually across 100+ stakeholders.
