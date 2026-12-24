@@ -1,6 +1,6 @@
 # Pankaj Jaswani
 
-### AI Operations & Analytics Lead | 0-to-1 BI Architecture, Commercial Excellence & Verified AI Workflows
+### Lead – Commercial Analytics & AI Operations | 0-to-1 BI Architecture, Commercial Excellence & LLM Workflows
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pankaj--jaswani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pankaj-jaswani/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-pankaj--jaswani.github.io-0F5C58?style=for-the-badge&logo=githubpages&logoColor=white)](https://pankaj-jaswani.github.io/)
@@ -29,7 +29,7 @@ Today at **icconX**, I lead **Commercial Analytics, AI Operations, and BI Govern
 
 | Tenure | Organization | Role |
 | :--- | :--- | :--- |
-| **Aug 2026 – Present** | **icconX** | AI Operations & Analytics Lead |
+| **Aug 2026 – Present** | **icconX** | Lead – Commercial Analytics & AI Operations |
 | **Apr 2021 – Mar 2026** | **Vivo India Rajasthan** | Incharge – Commercial & Revenue Analytics (FOM) |
 | **Aug 2019 – Mar 2021** | **Vivo India Rajasthan** | Executive – Reporting & Analytics (Sales Planning & Operations) |
 | **Oct 2016 – Aug 2019** | **Samsung Mobile** | Analyst – Sales Operations & Reporting |
