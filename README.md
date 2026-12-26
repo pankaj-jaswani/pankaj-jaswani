@@ -10,7 +10,7 @@
 
 ### Executive Overview
 
-Over **11+ years** across high-volume consumer electronics and multi-tier retail distribution (**icconX**, **Vivo India**, **Samsung Mobile**, **HTC**), I build and lead commercial analytics, pricing intelligence, BI semantic layers, and governed AI operations functions that establish metric trust first and ship verified decision systems at speed.
+Over **11+ years** across high-volume consumer electronics and multi-tier retail distribution (**icconX**, **Vivo Mobile**, **Samsung Mobile**, **HTC Mobile**), I build and lead commercial analytics, pricing intelligence, BI semantic layers, and governed AI operations functions that establish metric trust first and ship verified decision systems at speed.
 
 At **icconX (Strategy & Analytics)**, I lead **Commercial Analytics, BI Architecture, and AI Operations** in direct partnership with the Founder, wiring governed SQL variance views into structured JSON context packs and standardized LLM prompt pipelines to cut diagnostic turnaround by **70%+** with zero hallucinated math.
 
@@ -18,7 +18,7 @@ At **icconX (Strategy & Analytics)**, I lead **Commercial Analytics, BI Architec
 
 ### Executive Impact
 
-- **$95M+ USD (INR 800 Cr+)** annual commercial channel portfolio governed across multi-tier distribution at Vivo India.
+- **$95M+ USD (INR 800 Cr+)** annual commercial channel portfolio governed across multi-tier distribution at Vivo Mobile.
 - **70–85% cycle compression** across recurring reporting and root-cause diagnostics via SQL/ETL orchestration and structured LLM pipelines.
 - **$1.0M–$1.4M USD/month (INR 8–12 Cr/month)** in pricing and trade-rebate anomalies audited prior to payout via automated SQL exception gates.
 - **98.0% multi-layer KPI reconciliation accuracy** sustained across weekly, monthly, and quarterly leadership reviews (WBR / MBR / QBR).
@@ -38,11 +38,11 @@ At **icconX (Strategy & Analytics)**, I lead **Commercial Analytics, BI Architec
 
 | Tenure | Organization | Role |
 | :--- | :--- | :--- |
-| **2026 – Present** | **icconX** *(Strategy & Analytics)* | Lead – Commercial Analytics & AI Operations |
-| **2021 – 2026** | **Vivo India Rajasthan** *(Promoted internally)* | Incharge (Regional Analytics Lead) – Commercial & Revenue Analytics |
-| **2019 – 2021** | **Vivo India Rajasthan** | Executive – Reporting & Analytics (Sales Planning & Operations) |
+| **2026 – Present** | **icconX** | Lead – Commercial Analytics & AI Operations |
+| **2021 – 2026** | **Vivo Mobile** *(Promoted internally)* | Incharge (Regional Analytics Lead) – Commercial & Revenue Analytics |
+| **2019 – 2021** | **Vivo Mobile** | Executive – Reporting & Analytics (Sales Planning & Operations) |
 | **2016 – 2019** | **Samsung Mobile** | Analyst – Sales Operations & Reporting |
-| **2014 – 2016** | **HTC** | Executive – Data Operations & Analytics |
+| **2014 – 2016** | **HTC Mobile** | Executive – Data Operations & Analytics |
 
 **Academic Pedigree:** Master of Commerce (M.Com) & Bachelor of Commerce (B.Com), Jai Narain Vyas University (JNVU), Jodhpur.
 
