@@ -1,59 +1,60 @@
 # Pankaj Jaswani
 
-### Lead – Commercial Analytics & AI Operations | 0-to-1 BI Architecture, Commercial Excellence & LLM Workflows
+### Lead – Commercial Analytics & AI Operations | 0-to-1 BI Architecture, Revenue Growth Management (RGM) & Governed AI Operations
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pankaj--jaswani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pankaj-jaswani/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-pankaj--jaswani.github.io-0F5C58?style=for-the-badge&logo=githubpages&logoColor=white)](https://pankaj-jaswani.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pankaj--jaswani.github.io-0D6E66?style=for-the-badge&logo=githubpages&logoColor=white)](https://pankaj-jaswani.github.io/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pankaj.vasudha1@gmail.com)
 
 ---
 
-### About
+### Executive Overview
 
-Over the past **11+ years** across high-volume consumer electronics and multi-channel retail distribution (**Vivo India Rajasthan**, **icconX**), I have built commercial analytics and AI operations systems that fix metric trust first, then ship executive BI, anomaly audits, and automated workflows in hours instead of weeks.
+Over **11+ years** across high-volume consumer electronics and multi-tier retail distribution (**icconX**, **Vivo India**, **Samsung Mobile**, **HTC**), I build and lead commercial analytics, pricing intelligence, BI semantic layers, and governed AI operations functions that establish metric trust first and ship verified decision systems at speed.
 
-Today at **icconX**, I lead **Commercial Analytics, AI Operations, and BI Governance** with a lean team of **4+ analysts**, accelerating KPI dashboards, diagnostics, and internal tools cutting turnaround by **70%+** while maintaining strict metric verification and data security.
-
----
-
-### What I Deliver
-
-- **0-to-1 Analytics & Lean Team Leadership:** Building end-to-end analytics functions, commercial KPI hierarchies, and self-serve BI ecosystems from scratch with lean, high-output teams.
-- **AI-Native Execution:** Deploying LLM-powered workflows and process automation across analytics and operations to cut recurring reporting and diagnostic cycles by 70–85%.
-- **Commercial Excellence & Revenue Analytics:** Driving YoY sales growth across price bands, customer segments, SKU/model tiers, and distributor/retailer networks across an **INR 800 Cr+** commercial portfolio.
-- **Data Verification & AI Security Governance:** Acting as the quality gatekeeper by auditing AI-generated outputs, dashboard logic, metric definitions, and data privacy controls so Founders and CXOs can act on verified, P&L-ready numbers.
+At **icconX (Strategy & Analytics)**, I lead **Commercial Analytics, BI Architecture, and AI Operations** in direct partnership with the Founder, wiring governed SQL variance views into structured JSON context packs and standardized LLM prompt pipelines to cut diagnostic turnaround by **70%+** with zero hallucinated math.
 
 ---
 
-### Career Journey
+### Executive Impact
+
+- **$95M+ USD (INR 800 Cr+)** annual commercial channel portfolio governed across multi-tier distribution at Vivo India.
+- **70–85% cycle compression** across recurring reporting and root-cause diagnostics via SQL/ETL orchestration and structured LLM pipelines.
+- **$1.0M–$1.4M USD/month (INR 8–12 Cr/month)** in pricing and trade-rebate anomalies audited prior to payout via automated SQL exception gates.
+- **98.0% multi-layer KPI reconciliation accuracy** sustained across weekly, monthly, and quarterly leadership reviews (WBR / MBR / QBR).
+
+---
+
+### What I Solve for Leadership
+
+- **0-to-1 BI & Governed Semantic Layers:** Enterprise KPI dictionaries, Gross-to-Net (GTN) revenue waterfalls, dimensional star-schema design, and Row-Level Security (RLS) in Power BI & SQL.
+- **Verified AI Operations & Workflow Leverage:** Deterministic SQL metric computation paired with structured JSON context payloads, standardized LLM prompt templates, threshold triggers, and Zero-Data-Retention boundaries.
+- **Revenue Growth Management (RGM) & Pricing Intelligence:** Decomposing unit-realization movements into pure SKU price effect versus product-mix shift alongside quarterly partner reorder retention cohorts.
+- **Channel DMS & Margin Protection:** End-to-end 4-tier primary-to-secondary sell-through visibility, channel inventory Weeks-of-Cover (WoC), and automated pre-payout rebate ROI audits.
+
+---
+
+### Career History
 
 | Tenure | Organization | Role |
 | :--- | :--- | :--- |
-| **Aug 2026 – Present** | **icconX** | Lead – Commercial Analytics & AI Operations |
-| **Apr 2021 – Mar 2026** | **Vivo India Rajasthan** | Incharge – Commercial & Revenue Analytics (FOM) |
-| **Aug 2019 – Mar 2021** | **Vivo India Rajasthan** | Executive – Reporting & Analytics (Sales Planning & Operations) |
-| **Oct 2016 – Aug 2019** | **Samsung Mobile** | Analyst – Sales Operations & Reporting |
-| **Nov 2014 – Sep 2016** | **HTC** | Executive – Data Operations & Analytics |
+| **2026 – Present** | **icconX** *(Strategy & Analytics)* | Lead – Commercial Analytics & AI Operations |
+| **2021 – 2026** | **Vivo India Rajasthan** *(Promoted internally)* | Incharge (Regional Analytics Lead) – Commercial & Revenue Analytics |
+| **2019 – 2021** | **Vivo India Rajasthan** | Executive – Reporting & Analytics (Sales Planning & Operations) |
+| **2016 – 2019** | **Samsung Mobile** | Analyst – Sales Operations & Reporting |
+| **2014 – 2016** | **HTC** | Executive – Data Operations & Analytics |
+
+**Academic Pedigree:** Master of Commerce (M.Com) & Bachelor of Commerce (B.Com), Jai Narain Vyas University (JNVU), Jodhpur.
 
 ---
 
-### Selected Impact & Systems Built
+### Core Capabilities
 
-- **0-to-1 AI-Native Analytics Function (icconX):** Built the analytics and BI stack from scratch with a lean 4+ analyst team, partnering directly with the Founder on P&L and channel scorecards and audited AI tooling.
-- **Multi-Layer Data Quality & Governance Framework:** Three-layer verification system (Power Query + SQL exception detection + executive BI audit layer) delivering 98% accuracy across an INR 800 Cr+ commercial portfolio.
-- **Revenue Leakage Prevention Engine:** SQL-based anomaly detection tracking pricing exceptions, scheme violations, and incentive payouts across 10 channel partners, preventing INR 8–12 Cr/month in revenue leakage.
-- **RepoX Automated Data Pipeline:** Desktop pipeline automation reducing daily manual reporting from 3–4 hours to 20 minutes (70% reduction) and saving 1,200+ hours annually across 100+ stakeholders.
+**Commercial & Leadership:** Revenue Growth Management (RGM) · Gross-to-Net (GTN) Waterfalls · Price vs SKU-Mix Decomposition · Inventory Weeks-of-Cover (WoC) · Trade Promotion & Rebate ROI · Revenue Operations (RevOps) · Business Operations (BizOps) · 0-to-1 BI Function Setup · Founder & CXO Advisory
 
----
-
-### Core Stack & Expertise
-
-**Leadership & Commercial:** AI Operations · Analytics Leadership · Commercial Excellence & Revenue Analytics · Revenue Operations (RevOps) · Decision Intelligence · Sales & Distribution (S&D) Analytics · KPI Frameworks · Business Operations (BizOps) · Data Governance & Verification
-
-**BI, Data & Automation:** Microsoft Power BI · SQL · Power Query · Power Automate · Python · LLM-Powered Analytics Workflows & Process Automation · SharePoint
+**BI, Data & AI Ops Stack:** Microsoft Power BI · DAX & Semantic Modeling · SQL (CTEs, Window Functions) · Power Query ETL · Python & Power Automate · Structured SQL-to-JSON LLM Prompt Pipelines · Data Verification & QA Gates · Row-Level Security (RLS)
 
 ---
 
-**Single Source of Truth & Sync SOP:** Maintained in [`pankaj-jaswani.github.io`](https://github.com/pankaj-jaswani/pankaj-jaswani.github.io) (`profile.json` + `SYNC_SOP.md` + automated CI quality gate).
-
-Connect on LinkedIn: [linkedin.com/in/pankaj-jaswani](https://www.linkedin.com/in/pankaj-jaswani/)
+Explore full production architectures & practitioner memos: **[pankaj-jaswani.github.io](https://pankaj-jaswani.github.io/)**  
+Connect on LinkedIn: **[linkedin.com/in/pankaj-jaswani](https://www.linkedin.com/in/pankaj-jaswani/)**
