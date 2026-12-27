@@ -20,8 +20,8 @@ At **icconX (Strategy & Analytics)**, I lead **Commercial Analytics, BI Architec
 
 - **$95M+ USD (INR 800 Cr+)** annual commercial channel portfolio governed across multi-tier distribution at Vivo Mobile.
 - **70–85% cycle compression** across recurring reporting and root-cause diagnostics via SQL/ETL orchestration and structured LLM pipelines.
-- **$1.0M–$1.4M USD/month (INR 8–12 Cr/month)** in pricing and trade-rebate anomalies audited prior to payout via automated SQL exception gates.
-- **98.0% multi-layer KPI reconciliation accuracy** sustained across weekly, monthly, and quarterly leadership reviews (WBR / MBR / QBR).
+- **$1.0M–$1.4M USD/month (INR 8–12 Cr/month)** in distributor trade-rebate and price-protection payouts audited prior to release via automated SQL exception gates (50–70 anomalies/mo caught).
+- **98%+ multi-layer data reconciliation accuracy** sustained across 10+ distributor feeds and weekly, monthly, and quarterly leadership reviews (WBR / MBR / QBR).
 
 ---
 
